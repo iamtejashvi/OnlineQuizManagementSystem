@@ -1,0 +1,14 @@
+bin/
+target/
+.settings/
+.classpath
+.project
+
+*.class
+*.log
+
+.metadata/
+
+apache-tomcat*/
+
+node_modules/
